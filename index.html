@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<div style="padding:40px; font-size:32px"
+If you see this, its working!
+</div>
+
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anthony Davenport | Writing & Digital Media</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="bg" role="img" aria-label="Background photo"></div>
+
+  <header class="header">
+    <img class="avatar" src="portrait.JPG" alt="Portrait of Anthony Davenport smiling." />
+    <div class="header-text">
+      <h1>Anthony Davenport</h1>
+      <p class="subtitle">Writing & Digital Media — Portfolio</p>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Site sections">
+    <button class="tab active" data-target="work">Work</button>
+    <button class="tab" data-target="about">About</button>
+    <button class="tab" data-target="contact">Links</button>
+  </nav>
+
+  <main class="card" aria-live="polite">
+    <!-- WORK -->
+    <section id="work" class="panel active">
+      <h2>Featured Work</h2>
+
+      <article class="item">
+        <h3>Blog Post: <span class="muted">[A Beginner's Guide to Photos]</span></h3>
+        <p class="desc">A begginer's guide to photography and some of its insider secrets! Come with me and hear my share of what seperates the good and the bad and what makes the art magical!</p>
+        <a class="btn" href="https://medium.com/@anthonyd24/a-beginners-guide-to-photos-3a3d640280e3" target="_blank" rel="noopener">Read the blog post</a>
+      </article>
+
+      <article class="item">
+        <h3>Podcast: <span class="muted">[Campus Life Unfiltered: VT Student Answers]</span></h3>
+        <p class="desc">Join me and  a few of my amazing classmates as we educate the incoming classes! Hear a casual conversation podcast about some of our preferences, favorite memories, and neat tricks to surving campus life. A neat, yet fun, project that taught us teamwork and proper editing software to make a special little slice of VT!</p>
+
+        <!-- Option A: SoundCloud embed -->
+        <div class="embed">
+         <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2209858385&color=%23150f0a&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/anthony-davenport-5637357" title="Anthony Davenport" target="_blank" style="color: #cccccc; text-decoration: none;">Anthony Davenport</a> · <a href="https://soundcloud.com/anthony-davenport-5637357/campus-life-unfiltered-vt" title="Campus Life Unfiltered: VT Student Answers" target="_blank" style="color: #cccccc; text-decoration: none;">Campus Life Unfiltered: VT Student Answers</a></div>
+
+
+        <!-- Option B: If you only have a link, use this instead:
+        <a class="btn" href="PASTE_PODCAST_LINK_HERE" target="_blank" rel="noopener">Listen on SoundCloud</a>
+      -->
+      </article>
+
+      <article class="item">
+        <h3>Video: <span class="muted">[Virginia Tech Documentary]</span></h3>
+        <p class="desc">A quick description of the video—what it communicates and what choices you made in editing/design.</p>
+
+        <div class="embed">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/y702JkCP9P8?si=WOq0enA5gL8L7Nth" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <!-- Or link-only:
+        <a class="btn" href="PASTE_YOUTUBE_LINK_HERE" target="_blank" rel="noopener">Watch on YouTube</a>
+        -->
+      </article>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="panel">
+      <h2>About Me</h2>
+      <p>
+        My name is Anthony Mace Davenport and I am a proud sophomore of Virginia Tech. I study Ocean Engineering and find myself at the library, research labs, and coffee shops around campus. Along with my interest in STEM, I also have a hobby in photography which I love to take extra classes for! Moreover, My interest in Writing and Digital Media stems from a desire to take my shots and knowledge to a field where I cna share and connect with like-minded individuals.
+      </p>
+
+      <div class="two-col">
+        <div>
+          <h3>Highlights</h3>
+          <ul>
+            <li>Student at Virginia Tech</li>
+            <li>Interests: engineering, storytelling, media</li>
+            <li>Tools: HTML/CSS, audio/video editing, etc.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Outside Resource</h3>
+          <p>link to LinkedIn.</p>
+          <a class="btn" href="https://www.linkedin.com/jobs/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+
+      <p class="small">
+        Images used are original photos and/or Creative Commons-licensed assets with appropriate attribution where needed.
+      </p>
+    </section>
+
+    <!-- LINKS -->
+    <section id="contact" class="panel">
+      <h2>Quick Links</h2>
+      <p>Convenient shortcuts for grading + usability.</p>
+
+      <div class="link-grid">
+        <a class="chip" href="https://medium.com/@anthonyd24/a-beginners-guide-to-photos-3a3d640280e3" target="_blank" rel="noopener">Blog</a>
+        <a class="chip" href="https://soundcloud.com/anthony-davenport-5637357/campus-life-unfiltered-vt" target="_blank" rel="noopener">Podcast</a>
+        <a class="chip" href="https://youtu.be/y702JkCP9P8?si=jk9GPfP5AiZcfPds" target="_blank" rel="noopener">Video</a>
+        <a class="chip" href="https://www.linkedin.com/jobs/" target="_blank" rel="noopener">Outside Resource</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Anthony Davenport</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
